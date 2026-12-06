@@ -17,6 +17,7 @@
 * [Animaciones (F3)](primeros-pasos/animaciones.md)
 * [Chat y comandos de rol](comunicacion/chat.md)
 * [Voz](comunicacion/voz.md)
+* [El móvil](comunicacion/movil.md)
 * [Puertas y cerraduras](primeros-pasos/puertas.md)
 * [Tu casa: comprar, alquilar y decorar](primeros-pasos/vivienda.md)
 * [Heridas, muerte y hospital](primeros-pasos/muerte.md)

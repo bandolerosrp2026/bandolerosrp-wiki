@@ -19,6 +19,7 @@ palabra («gasolina», «carnet», «multa», «tatuaje»…) y te sale la pági
 | Usar, dar o tirar objetos | [Inventario](primeros-pasos/inventario.md) (**TAB**) |
 | Hablar por el chat o hacer rol escrito (/me, /do) | [Chat y comandos de rol](comunicacion/chat.md) (**T**) |
 | Que me oigan más lejos o hablar por radio | [Voz](comunicacion/voz.md) |
+| Llamar, mandar mensajes, mirar el banco, pedir mi coche o pagar facturas desde el móvil | [El móvil](comunicacion/movil.md) |
 | Saber qué pasa si me hieren o muero | [Heridas, muerte y hospital](primeros-pasos/muerte.md) |
 
 ## Ganar dinero

@@ -19,6 +19,7 @@
 * [Voz](comunicacion/voz.md)
 * [El móvil](comunicacion/movil.md)
 * [Puertas y cerraduras](primeros-pasos/puertas.md)
+* [Puente del río](primeros-pasos/puente-rio.md)
 * [Tu casa: comprar, alquilar y decorar](primeros-pasos/vivienda.md)
 * [Heridas, muerte y hospital](primeros-pasos/muerte.md)
 * [Salud y enfermedades](primeros-pasos/salud.md)
